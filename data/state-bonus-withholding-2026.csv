@@ -1,0 +1,52 @@
+state,state_code,status,flat_rate_pct,rate_text,how_it_works,source
+Alabama,AL,flat_rate,5.0,5%,Employers may use this rate on bonuses and other supplemental pay.,https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf
+Alaska,AK,no_state_wage_tax,,,,
+Arizona,AZ,not_verified,,,,
+Arkansas,AR,not_verified,,,,
+California,CA,flat_rate,10.23,10.23%,"Bonuses and stock options paid separately (6.6% for other supplemental pay), plus 1.3% for State Disability Insurance.",https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf
+Colorado,CO,not_verified,,,,
+Connecticut,CT,not_verified,,,,
+Delaware,DE,not_verified,,,,
+District of Columbia,DC,not_verified,,,,
+Florida,FL,no_state_wage_tax,,,,
+Georgia,GA,flat_rate,4.99,4.99%,"The income tax rate in effect when the bonus is paid. It was 5.19% earlier in 2026; employers could start using 4.99% on May 11, 2026.",https://dor.georgia.gov/taxes/important-tax-updates
+Hawaii,HI,no_flat_rate,,No flat rate,"The bonus is combined with regular pay, or averaged over several pay periods when it covers more than one.",https://files.hawaii.gov/tax/news/pubs/25BkltA.pdf
+Idaho,ID,not_verified,,,,
+Illinois,IL,flat_rate,4.95,4.95%,The regular flat income tax rate; the state’s booklet gives no separate bonus rate.,https://tax.illinois.gov/forms/withholding/currentyear/il-700-t-withholding-guide-tables.html
+Indiana,IN,not_verified,,,,
+Iowa,IA,not_verified,,,,
+Kansas,KS,not_verified,,,,
+Kentucky,KY,not_verified,,,,
+Louisiana,LA,not_verified,,,,
+Maine,ME,not_verified,,,,
+Maryland,MD,varies_by_county,,8.75% to 9.80%,For an annual bonus paid as a lump sum to a resident: 6.50% state tax plus the highest local rate in the employee’s county. Residents who work in Delaware have a separate 3.30% rate.,https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf
+Massachusetts,MA,not_verified,,,,
+Michigan,MI,not_verified,,,,
+Minnesota,MN,not_verified,,,,
+Mississippi,MS,not_verified,,,,
+Missouri,MO,flat_rate,4.7,4.7%,Optional flat rate; the employer can instead combine the bonus with regular pay.,https://dor.mo.gov/forms/Withholding%20Formula_2026.pdf
+Montana,MT,flat_rate,5.0,5%,Optional flat rate; the employer can instead combine the bonus with regular pay.,https://revenue.mt.gov/publications/montana-employer-and-information-agent-guide
+Nebraska,NE,flat_rate,3.5,3.5%,Optional flat rate; the employer can instead combine the bonus with regular pay.,https://revenue.nebraska.gov/businesses/withholding-tax
+Nevada,NV,no_state_wage_tax,,,,
+New Hampshire,NH,no_state_wage_tax,,,,
+New Jersey,NJ,no_flat_rate,,No flat rate,"Combined with regular pay, or withheld with the state tables without exemptions when paid separately.",https://www.nj.gov/treasury/taxation/pdf/current/njwt.pdf
+New Mexico,NM,flat_rate,5.9,5.9%,Applies when the employer uses the flat rate for federal withholding.,https://www.tax.newmexico.gov/all-nm-taxes/current-historic-tax-rates-overview/withholding-tax-rates/
+New York,NY,flat_rate,11.7,11.70%,"Optional flat rate when tax is withheld from regular wages. New York City and Yonkers residents have additional city withholding, not included here.",https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nys.pdf
+North Carolina,NC,flat_rate,4.09,4.09%,Optional flat rate when tax is withheld from regular wages; the employer can instead combine the bonus with regular pay.,https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open
+North Dakota,ND,flat_rate,1.5,1.50%,Optional flat rate; the employer can instead combine the bonus with regular pay.,https://www.tax.nd.gov/sites/www/files/documents/forms/individual/2026-iit/2026-income-tax-withholding-rates-booklet.pdf
+Ohio,OH,not_verified,,,,
+Oklahoma,OK,not_verified,,,,
+Oregon,OR,flat_rate,8.0,8%,Optional flat rate when the bonus is paid on a different day from regular pay.,https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf
+Pennsylvania,PA,not_verified,,,,
+Rhode Island,RI,not_verified,,,,
+South Carolina,SC,not_verified,,,,
+South Dakota,SD,no_state_wage_tax,,,,
+Tennessee,TN,no_state_wage_tax,,,,
+Texas,TX,no_state_wage_tax,,,,
+Utah,UT,not_verified,,,,
+Vermont,VT,not_verified,,,,
+Virginia,VA,not_verified,,,,
+Washington,WA,no_state_wage_tax,,,,
+West Virginia,WV,not_verified,,,,
+Wisconsin,WI,not_verified,,,,
+Wyoming,WY,no_state_wage_tax,,,,

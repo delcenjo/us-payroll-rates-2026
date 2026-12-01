@@ -1,0 +1,47 @@
+[
+ {
+  "city": "Chicago",
+  "state_code": "IL",
+  "minimum_wage": 17.05,
+  "in_effect_since": "July 1, 2026",
+  "next_rate": null,
+  "next_rate_date": "",
+  "source": "https://www.chicago.gov/city/en/depts/bacp/supp_info/minimumwageinformation.html"
+ },
+ {
+  "city": "Denver",
+  "state_code": "CO",
+  "minimum_wage": 19.29,
+  "in_effect_since": "January 1, 2026",
+  "next_rate": 19.84,
+  "next_rate_date": "January 1, 2027",
+  "source": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/Denver-Labor/Citywide-Minimum-Wage/Minimum-Wage"
+ },
+ {
+  "city": "Minneapolis",
+  "state_code": "MN",
+  "minimum_wage": 16.37,
+  "in_effect_since": "January 1, 2026",
+  "next_rate": 17.02,
+  "next_rate_date": "January 1, 2027",
+  "source": "https://minimumwage.minneapolismn.gov/"
+ },
+ {
+  "city": "Portland metro area",
+  "state_code": "OR",
+  "minimum_wage": 16.8,
+  "in_effect_since": "July 1, 2026",
+  "next_rate": null,
+  "next_rate_date": "",
+  "source": "https://www.oregon.gov/boli/workers/pages/minimum-wage-schedule.aspx"
+ },
+ {
+  "city": "Seattle",
+  "state_code": "WA",
+  "minimum_wage": 21.3,
+  "in_effect_since": "January 1, 2026",
+  "next_rate": 22.14,
+  "next_rate_date": "January 1, 2027",
+  "source": "https://www.seattle.gov/laborstandards/ordinances/minimum-wage"
+ }
+]

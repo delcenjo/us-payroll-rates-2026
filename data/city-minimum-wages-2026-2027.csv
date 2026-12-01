@@ -1,0 +1,6 @@
+city,state_code,minimum_wage,in_effect_since,next_rate,next_rate_date,source
+Chicago,IL,17.05,"July 1, 2026",,,https://www.chicago.gov/city/en/depts/bacp/supp_info/minimumwageinformation.html
+Denver,CO,19.29,"January 1, 2026",19.84,"January 1, 2027",https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/Denver-Labor/Citywide-Minimum-Wage/Minimum-Wage
+Minneapolis,MN,16.37,"January 1, 2026",17.02,"January 1, 2027",https://minimumwage.minneapolismn.gov/
+Portland metro area,OR,16.8,"July 1, 2026",,,https://www.oregon.gov/boli/workers/pages/minimum-wage-schedule.aspx
+Seattle,WA,21.3,"January 1, 2026",22.14,"January 1, 2027",https://www.seattle.gov/laborstandards/ordinances/minimum-wage
